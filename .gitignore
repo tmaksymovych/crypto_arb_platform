@@ -5,6 +5,15 @@ __pycache__/
 .venv/
 venv/
 .env
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# Agent scratch & orchestration state
+.agents/
 
 # Docker
 .dockerignore
