@@ -1,0 +1,66 @@
+[
+  {
+    "active": true,
+    "code": "USDT",
+    "networks": {
+      "ERC20": {
+        "active": true,
+        "contract_address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "deposit": true,
+        "fee": 3.5,
+        "network": "ERC20",
+        "withdraw": true
+      },
+      "TRC20": {
+        "active": true,
+        "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+        "deposit": true,
+        "fee": 1.0,
+        "network": "TRC20",
+        "withdraw": true
+      }
+    }
+  },
+  {
+    "active": true,
+    "code": "BTC",
+    "networks": {
+      "BTC": {
+        "active": true,
+        "contract_address": null,
+        "deposit": true,
+        "fee": 0.0002,
+        "network": "BTC",
+        "withdraw": true
+      }
+    }
+  },
+  {
+    "active": true,
+    "code": "ETH",
+    "networks": {
+      "ERC20": {
+        "active": true,
+        "contract_address": null,
+        "deposit": true,
+        "fee": 0.001,
+        "network": "ERC20",
+        "withdraw": true
+      }
+    }
+  },
+  {
+    "active": true,
+    "code": "SOL",
+    "networks": {
+      "SOL": {
+        "active": true,
+        "contract_address": null,
+        "deposit": true,
+        "fee": 0.01,
+        "network": "SOL",
+        "withdraw": true
+      }
+    }
+  }
+]

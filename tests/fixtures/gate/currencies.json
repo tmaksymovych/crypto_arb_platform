@@ -1,0 +1,338 @@
+[
+  {
+    "active": true,
+    "code": "BTC",
+    "networks": {
+      "BEP20": {
+        "active": null,
+        "contract_address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "deposit": true,
+        "fee": null,
+        "network": "BEP20",
+        "withdraw": true
+      },
+      "BTC": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "BTC",
+        "withdraw": true
+      }
+    }
+  },
+  {
+    "active": true,
+    "code": "ETH",
+    "networks": {
+      "ABS": {
+        "active": null,
+        "contract_address": null,
+        "deposit": false,
+        "fee": null,
+        "network": "ABS",
+        "withdraw": false
+      },
+      "ARBITRUM": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "ARBITRUM",
+        "withdraw": true
+      },
+      "ARBITRUM_NOVA": {
+        "active": null,
+        "contract_address": null,
+        "deposit": false,
+        "fee": null,
+        "network": "ARBITRUM_NOVA",
+        "withdraw": false
+      },
+      "BASE": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "BASE",
+        "withdraw": true
+      },
+      "BEP20": {
+        "active": null,
+        "contract_address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+        "deposit": true,
+        "fee": null,
+        "network": "BEP20",
+        "withdraw": true
+      },
+      "ERC20": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "ERC20",
+        "withdraw": true
+      },
+      "LINEA": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "LINEA",
+        "withdraw": true
+      },
+      "MANTAETH": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "MANTAETH",
+        "withdraw": true
+      },
+      "OP": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "OP",
+        "withdraw": true
+      },
+      "ZKSYNC": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "ZKSYNC",
+        "withdraw": true
+      }
+    }
+  },
+  {
+    "active": true,
+    "code": "SOL",
+    "networks": {
+      "SOL": {
+        "active": null,
+        "contract_address": null,
+        "deposit": true,
+        "fee": null,
+        "network": "SOL",
+        "withdraw": true
+      }
+    }
+  },
+  {
+    "active": true,
+    "code": "USDT",
+    "networks": {
+      "0G": {
+        "active": null,
+        "contract_address": "0x1217bfe6c773eec6cc4a38b5dc45b92292b6e189",
+        "deposit": false,
+        "fee": null,
+        "network": "0G",
+        "withdraw": false
+      },
+      "ALGO": {
+        "active": null,
+        "contract_address": "312769",
+        "deposit": false,
+        "fee": null,
+        "network": "ALGO",
+        "withdraw": true
+      },
+      "APT": {
+        "active": null,
+        "contract_address": "0x357b0b74bc833e95a115ad22604854d6b0fca151cecd94111770e5d6ffc9dc2b",
+        "deposit": true,
+        "fee": null,
+        "network": "APT",
+        "withdraw": true
+      },
+      "ARBITRUM": {
+        "active": null,
+        "contract_address": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+        "deposit": true,
+        "fee": null,
+        "network": "ARBITRUM",
+        "withdraw": true
+      },
+      "AVAXC": {
+        "active": null,
+        "contract_address": "0x9702230A8Ea53601f5cD2dc00fDBc13d4dF4A8c7",
+        "deposit": true,
+        "fee": null,
+        "network": "AVAXC",
+        "withdraw": true
+      },
+      "BEP20": {
+        "active": null,
+        "contract_address": "0x55d398326f99059fF775485246999027B3197955",
+        "deposit": true,
+        "fee": null,
+        "network": "BEP20",
+        "withdraw": true
+      },
+      "BTC": {
+        "active": null,
+        "contract_address": "aaaaa000000111111xxx00000xxx000111",
+        "deposit": false,
+        "fee": null,
+        "network": "BTC",
+        "withdraw": false
+      },
+      "CELO": {
+        "active": null,
+        "contract_address": "0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e",
+        "deposit": true,
+        "fee": null,
+        "network": "CELO",
+        "withdraw": true
+      },
+      "EOS": {
+        "active": null,
+        "contract_address": "USDT@tethertether",
+        "deposit": false,
+        "fee": null,
+        "network": "EOS",
+        "withdraw": true
+      },
+      "ERC20": {
+        "active": null,
+        "contract_address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+        "deposit": true,
+        "fee": null,
+        "network": "ERC20",
+        "withdraw": true
+      },
+      "GATECHAIN": {
+        "active": null,
+        "contract_address": "0x4151ab5072198d0843cd2999590ef292f49d6c66",
+        "deposit": true,
+        "fee": null,
+        "network": "GATECHAIN",
+        "withdraw": true
+      },
+      "GRAM": {
+        "active": null,
+        "contract_address": "EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+        "deposit": true,
+        "fee": null,
+        "network": "GRAM",
+        "withdraw": true
+      },
+      "KAIA": {
+        "active": null,
+        "contract_address": "0xd077a400968890eacc75cdc901f0356c943e4fdb",
+        "deposit": true,
+        "fee": null,
+        "network": "KAIA",
+        "withdraw": true
+      },
+      "KAVAEVM": {
+        "active": null,
+        "contract_address": "0x919C1c267BC06a7039e03fcc2eF738525769109c",
+        "deposit": true,
+        "fee": null,
+        "network": "KAVAEVM",
+        "withdraw": true
+      },
+      "KUSAMA": {
+        "active": null,
+        "contract_address": "1984",
+        "deposit": false,
+        "fee": null,
+        "network": "KUSAMA",
+        "withdraw": false
+      },
+      "MATIC": {
+        "active": null,
+        "contract_address": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+        "deposit": true,
+        "fee": null,
+        "network": "MATIC",
+        "withdraw": true
+      },
+      "MON": {
+        "active": null,
+        "contract_address": "0xe7cd86e13ac4309349f30b3435a9d337750fc82d",
+        "deposit": true,
+        "fee": null,
+        "network": "MON",
+        "withdraw": true
+      },
+      "NEAR": {
+        "active": null,
+        "contract_address": "usdt.tether-token.near",
+        "deposit": true,
+        "fee": null,
+        "network": "NEAR",
+        "withdraw": true
+      },
+      "OP": {
+        "active": null,
+        "contract_address": "0x01bff41798a0bcf287b996046ca68b395dbc1071",
+        "deposit": true,
+        "fee": null,
+        "network": "OP",
+        "withdraw": true
+      },
+      "OPBNB": {
+        "active": null,
+        "contract_address": "0x9e5aac1ba1a2e6aed6b32689dfcf62a509ca96f3",
+        "deposit": true,
+        "fee": null,
+        "network": "OPBNB",
+        "withdraw": true
+      },
+      "POLKADOT": {
+        "active": null,
+        "contract_address": "1984",
+        "deposit": true,
+        "fee": null,
+        "network": "POLKADOT",
+        "withdraw": true
+      },
+      "SOL": {
+        "active": null,
+        "contract_address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "deposit": true,
+        "fee": null,
+        "network": "SOL",
+        "withdraw": true
+      },
+      "TON": {
+        "active": null,
+        "contract_address": "EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+        "deposit": true,
+        "fee": null,
+        "network": "TON",
+        "withdraw": false
+      },
+      "TRC20": {
+        "active": null,
+        "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+        "deposit": true,
+        "fee": null,
+        "network": "TRC20",
+        "withdraw": true
+      },
+      "XPL": {
+        "active": null,
+        "contract_address": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+        "deposit": true,
+        "fee": null,
+        "network": "XPL",
+        "withdraw": true
+      },
+      "XTZ": {
+        "active": null,
+        "contract_address": "KT1XnTn74bUtxHfDtBmm2bGZAQfhPbvKWR8o",
+        "deposit": true,
+        "fee": null,
+        "network": "XTZ",
+        "withdraw": true
+      }
+    }
+  }
+]

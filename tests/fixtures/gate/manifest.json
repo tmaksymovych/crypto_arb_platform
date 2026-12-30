@@ -1,0 +1,21 @@
+{
+  "captured_at_utc": "2026-12-30T21:41:29Z",
+  "exchange": "gate",
+  "files": {
+    "book_ticker.json": "9ba96cad1abd17dc63ee27126ab3dab2df73020fa0512201f23e296c8b4759cb",
+    "currencies.json": "5729dcebc13326d94ba55907c398aca4cb0f35363c7dc068d19eb723f0292340",
+    "depth20.json": "eecffc41418df437ba1a6d897fb12a502e2bd2b977900a859bf84f97e8244346"
+  },
+  "sources": {
+    "book_ticker.json": "live",
+    "currencies.json": "live",
+    "depth20.json": "live"
+  },
+  "symbols": [
+    "BTC/USDT"
+  ],
+  "ws_endpoints": {
+    "book_ticker": "wss://api.gateio.ws/ws/v4/",
+    "depth20": "wss://api.gateio.ws/ws/v4/"
+  }
+}
