@@ -1,0 +1,21 @@
+{
+  "captured_at_utc": "2026-12-30T21:41:29Z",
+  "exchange": "binance",
+  "files": {
+    "book_ticker.json": "87b56e38fb716012d624733c264b0def2a2174e353d1b58c3c415321d8fdc88c",
+    "currencies.json": "719ed9b2996de50ad6f4e372d434fdc69c4381eef05be39169c18c75b03981a8",
+    "depth20.json": "a354c249bf76918f04789ba93f7be3d26c11f76e7030e801c776a3d381e30f00"
+  },
+  "sources": {
+    "book_ticker.json": "live",
+    "currencies.json": "contract_sample",
+    "depth20.json": "live"
+  },
+  "symbols": [
+    "BTC/USDT"
+  ],
+  "ws_endpoints": {
+    "book_ticker": "wss://stream.binance.com:9443/ws",
+    "depth20": "wss://stream.binance.com:9443/ws"
+  }
+}
